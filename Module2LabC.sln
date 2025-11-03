@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Module2LabC", "Module2LabC.csproj", "{0031440F-8CB4-4D26-8DA1-3200A4F942FF}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{0031440F-8CB4-4D26-8DA1-3200A4F942FF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0031440F-8CB4-4D26-8DA1-3200A4F942FF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0031440F-8CB4-4D26-8DA1-3200A4F942FF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0031440F-8CB4-4D26-8DA1-3200A4F942FF}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {245A57E9-6F77-44D3-96CF-C31A7FB74A36}
+	EndGlobalSection
+EndGlobal

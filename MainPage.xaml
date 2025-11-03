@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Module2LabC.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Image
+                Source="telegraphkey.jpg"
+                HeightRequest="185"
+                Aspect="AspectFit"
+                SemanticProperties.Description="dot net bot in a hovercraft number nine" />
+
+            <Label
+                Text="Morse Coder"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" />
+            <Label
+                x:Name="codeLbl"
+                Text=""
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level3" />
+            <Label
+                x:Name="MessageLbl"
+                Text=""
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level3" />
+
+            <HorizontalStackLayout>
+                <Button
+                    x:Name="DashBtn"
+                    Text="   -   " 
+                    Clicked="OnDashClicked"
+                    FontSize="Title"
+                    HorizontalOptions="Fill" />
+                <Button
+                    x:Name="DotBtn"
+                    Text="   .   " 
+                    Clicked="OnDotClicked"
+                    FontSize="Title"
+                    HorizontalOptions="Fill" />
+                <Button
+                    x:Name="SpaceBtn"
+                    Text="   |_|   " 
+                    Clicked="OnSpaceClicked"
+                    FontSize="Title"
+                    HorizontalOptions="Fill" />
+            </HorizontalStackLayout>
+            <Label
+                x:Name="OutputLbl"
+                Text=""
+                Style="{StaticResource SubHeadline}"
+                SemanticProperties.HeadingLevel="Level3" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
